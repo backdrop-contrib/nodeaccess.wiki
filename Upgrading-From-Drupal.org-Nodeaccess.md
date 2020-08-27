@@ -1,3 +1,0 @@
-Upgrading from the nodeaccess module on Drupal.org is east. Remove the existing module using composer. Then add this module using composer and run the update hook. It is important to not that you SHOULD NOT uninstall the module before removing via composer. This is how the module will get the settings from the old module and convert the data.
-
-This functionality is still pending. Right now Nodeaccess here is best suited for new installs, but the conversion process should be developed by September 1, 2020.
