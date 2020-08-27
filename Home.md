@@ -24,7 +24,7 @@ node pages. You can click this and assign permissions for that node.
 
 For a full description of the module, visit the project page below. That is also the place to submit pull requests.
 
-[Nodeaccess GitHub repository](https://github.com/ElusiveMind/nodeaccess)
+[Nodeaccess GitHub repository](https://github.com/ElusiveMind/nodeaccess). 
 [Nodeaccess Packagist repository](https://packagist.org/packages/mbagnall/nodeaccess)
 
 To submit bug reports, feature suggestions:
