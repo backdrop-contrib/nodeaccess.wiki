@@ -14,7 +14,7 @@ type you have on your site.
 
 Allowed roles are configured in the permissions section under Nodeaccess. Select the roles that you wish to control access to. Note that if you elect to grant access to Authenticated Users, all of the roles become granular. Authenticated grants make everything else granular. Note that if you elect authenticated grants for any permission on any node, that node becomes accessible to all roles within that permission set.
 
-NODE TYPE SETTINGS:
+**NODE TYPE SETTINGS:**
 
 For each node type on your site, you can set default role access permissions 
 and choose if the nodeaccess tab should be available on that node edit page. If nodeaccess
