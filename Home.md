@@ -14,7 +14,6 @@ as it was tough to understand without the visuals.
 
 [Nodeaccess Wiki](https://github.com/ElusiveMind/nodeaccess/wiki)
 
-
 This module allows you to manage permissions for nodes by role and user. In
 other words, it implements per node access control for users and groups. With
 this module, you can restrict access to any individual node without having to
@@ -24,7 +23,8 @@ node pages. You can click this and assign permissions for that node.
 
 For a full description of the module, visit the project page below. That is also the place to submit pull requests.
 
-[Nodeaccess GitHub repository](https://github.com/ElusiveMind/nodeaccess). 
+[Nodeaccess GitHub repository](https://github.com/ElusiveMind/nodeaccess)
+
 [Nodeaccess Packagist repository](https://packagist.org/packages/mbagnall/nodeaccess)
 
 To submit bug reports, feature suggestions:
