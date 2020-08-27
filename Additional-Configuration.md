@@ -10,33 +10,33 @@ your site.
 The settings page has a section for roles, and then a section for every node 
 type you have on your site.
 
-ALLOWED ROLES:
+**ALLOWED ROLES:**
 
-The allowed roles section allows you to choose what roles will appear on the 
-node grant tab. Just check each role you want to appear. Note that you can 
-still set defaults for all roles as the admin user, these options just hide 
-what is available on each node page.
+Allowed roles are configured in the permissions section under Nodeaccess. Select the roles that you wish to control access to. Note that if you elect to grant access to Authenticated Users, all of the roles become granular. Authenticated grants make everything else granular. Note that if you elect authenticated grants for any permission on any node, that node becomes accessible to all roles within that permission set.
 
 NODE TYPE SETTINGS:
 
 For each node type on your site, you can set default role access permissions 
-and choose if the grant tab should be available on that page. If the show 
-grant tab option is not checked, the grant tab will not appear on the node 
-page regardless of user permissions.
+and choose if the nodeaccess tab should be available on that node edit page. If nodeaccess
+options for that node are not enabled, the grant tab will not appear on the node 
+edit page regardless of user permissions.
 
 For each node type, you can also choose the default permissions for that type. 
-To emulate standard drupal permissions, you would give anonymous user and 
+To emulate standard Drupal permissions, you would give anonymous user and 
 authenticated user view permissions for each node type. Note that once this 
-module is first enabled, no permissions are granted, so it is important to set 
-defaults.
+module is first enabled, view grants are defined for each node based on the
+current access grants in the permissions section of your Drupal site.
 
 The default permissions for each node type will apply to any node which does 
 not have permissions set, either at the time you submit the settings or when 
 any new node is created. For already existing nodes, the defaults will apply 
 only to those nodes which have not had custom permissions set on the node 
-grants tab. 
+grants tab.
 
-TIPS:
+Note that on the defaults section for each node type you can set permissions for
+node authors. These cannot be modified on a per-node basis. So set these wisely.
+
+**TIPS:**
 
 If you grant authenticated users edit permission, you cannot revoke that for 
 any user who is a member of authenticated users. For example, if you wanted 
