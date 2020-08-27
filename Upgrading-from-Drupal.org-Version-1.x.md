@@ -1,5 +1,7 @@
-If you are updating your module from Drupal.org's 1.x version, then you will have to do slightly differently than you have in the past.
+Upgrading from the nodeaccess module on Drupal.org is straight forward. Remove the existing module using composer. Then add this module using composer and run the update hook.
 
+Steps:
+---
 1. DO NOT UNINSTALL THE MODULE. If you do this you will lose all your settings.
 2. Remove the existing module either by doing `composer remove drupal/nodeaccess` or deleting the module folder depending on how you installed it.
 3. Install the new module by typing `composer require mbagnall/nodeaccess`
