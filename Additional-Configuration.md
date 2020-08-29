@@ -12,7 +12,7 @@ Allowed roles are configured in the permissions section under Nodeaccess. Select
 
 ![](https://mbagnall.s3.us-east-1.amazonaws.com/per-node-access.png)
 
-**NODE TYPE SETTINGS:**
+**NODE TYPE SETTINGS:**  
 <img src="https://mbagnall.s3.us-east-1.amazonaws.com/content-sidebar-open.png" align="right">
 For each node type on your site, you can set default role access permissions 
 and choose if the nodeaccess tab should be available on that node edit page. If nodeaccess
