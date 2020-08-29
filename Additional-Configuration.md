@@ -2,20 +2,18 @@
 CONFIGURATION
 -------------
 
-Once you check the enable box and submit the page, no nodes will be accessible
-to anyone other than the admin user. You just set permissions on the
-nodeaccess settings page (/admin/config/people/nodeaccess) to enable access to 
-your site.
-
-The settings page has a section for roles, and then a section for every node 
-type you have on your site.
+When you enable this module, you will not have immediately restricted access to your site. You need to enable Nodeaccess for each
+content type you wish to set access to. If you disable a content type from node access, then access to those nodes in that type will
+default to what you have listed in your permissions and not be controlled on a per node basis.
 
 **ALLOWED ROLES:**
 
 Allowed roles are configured in the permissions section under Nodeaccess. Select the roles that you wish to control access to. Note that if you elect to grant access to Authenticated Users, all of the roles become granular. Authenticated grants make everything else granular. Note that if you elect authenticated grants for any permission on any node, that node becomes accessible to all roles within that permission set.
 
-**NODE TYPE SETTINGS:**
+![](https://mbagnall.s3.us-east-1.amazonaws.com/per-node-access.png)
 
+**NODE TYPE SETTINGS:**
+<img src="https://mbagnall.s3.us-east-1.amazonaws.com/content-sidebar-open.png" align="right">
 For each node type on your site, you can set default role access permissions 
 and choose if the nodeaccess tab should be available on that node edit page. If nodeaccess
 options for that node are not enabled, the grant tab will not appear on the node 
