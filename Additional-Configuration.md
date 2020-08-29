@@ -11,7 +11,7 @@ default to what you have listed in your permissions and not be controlled on a p
 Allowed roles are configured in the permissions section under Nodeaccess. Select the roles that you wish to control access to. Note that if you elect to grant access to Authenticated Users, all of the roles become granular. Authenticated grants make everything else granular. Note that if you elect authenticated grants for any permission on any node, that node becomes accessible to all roles within that permission set.
 
 ![](https://mbagnall.s3.us-east-1.amazonaws.com/per-node-access.png)
-
+---
 **NODE TYPE SETTINGS:**  
 <img src="https://mbagnall.s3.us-east-1.amazonaws.com/content-sidebar-open.png" align="right">
 For each node type on your site, you can set default role access permissions 
